@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Produtos</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-header__title">Catálogo de Produtos</h1>
+      <p class="site-header__sub">Encontre o que você precisa</p>
+
+      <!-- Barra de busca -->
+      <div class="search-bar">
+        <input
+          type="search"
+          id="input-busca"
+          class="search-bar__input"
+          placeholder="Buscar produto..."
+          autocomplete="off"
+          aria-label="Buscar produto"
+        />
+      </div>
+
+      <!-- Filtro por categoria -->
+      <div id="filtros" class="filtros" role="group" aria-label="Filtrar por categoria"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Contagem de resultados -->
+    <p id="contagem" class="contagem"></p>
+
+    <!-- Grid de produtos gerado pelo JS -->
+    <div id="grid-produtos" class="product-grid"></div>
+
+    <!-- Estado vazio (busca sem resultado) -->
+    <div id="sem-resultado" class="empty-state hidden">
+      <span class="empty-state__icon">🔍</span>
+      <p>Nenhum produto encontrado.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="footer-year"></span> Catálogo de Produtos</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
